@@ -6,5 +6,3 @@ export const navItems = [
   "experience",
   "contact",
 ] as const;
-
-export type NavItem = (typeof navItems)[number];

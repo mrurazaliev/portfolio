@@ -7,8 +7,7 @@
   "A11y": {
     "skip": "Skip to content",
     "home": "Home",
-    "photo": "Photo: {name}",
-    "external": "(opens in a new tab)"
+    "photo": "Photo: {name}"
   },
   "Nav": {
     "about": "About",
@@ -60,7 +59,6 @@
     "all": "All",
     "shown": "{count, plural, one {Showing # project} other {Showing # projects}}",
     "empty": "No projects with this technology yet.",
-    "details": "Details",
     "github": "GitHub",
     "demo": "Demo"
   },

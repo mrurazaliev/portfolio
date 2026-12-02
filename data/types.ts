@@ -3,11 +3,6 @@ import type { Locale } from "@/i18n/routing";
 /** Текст на двух языках. Ключи совпадают с routing.locales */
 export type Localized = Record<Locale, string>;
 
-/** Берёт строку на нужном языке */
-export function pick(value: Localized, locale: Locale): string {
-  return value[locale];
-}
-
 export type SkillGroup = "frontend" | "backend" | "tools";
 
 export type Project = {
