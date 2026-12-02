@@ -1,0 +1,121 @@
+{
+  "Meta": {
+    "title": "{name} — Frontend Developer",
+    "description": "Frontend developer portfolio: React, Next.js and Node.js projects, skills, experience and contacts.",
+    "projectTitle": "{project} — {name}"
+  },
+  "A11y": {
+    "skip": "Skip to content",
+    "home": "Home",
+    "photo": "Photo: {name}",
+    "external": "(opens in a new tab)"
+  },
+  "Nav": {
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "contact": "Contact",
+    "open": "Open menu",
+    "close": "Close menu",
+    "main": "Main navigation"
+  },
+  "Theme": {
+    "toggle": "Toggle theme"
+  },
+  "LocaleSwitcher": {
+    "label": "Language",
+    "ru": "Русский",
+    "en": "English"
+  },
+  "Hero": {
+    "status": "Open to opportunities",
+    "greeting": "Hi, I'm",
+    "tagline": "I build interfaces that load fast, work the way you expect and look good on any screen.",
+    "projects": "My projects",
+    "contact": "Get in touch",
+    "scroll": "Scroll down"
+  },
+  "About": {
+    "title": "About me",
+    "city": "Location",
+    "focus": "Focus",
+    "stack": "Core stack",
+    "projects": "Projects",
+    "projectsCount": "{count, plural, one {# project} other {# projects}}"
+  },
+  "Skills": {
+    "title": "Skills",
+    "subtitle": "The technologies I work with every day.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Tools"
+    }
+  },
+  "Projects": {
+    "title": "Projects",
+    "subtitle": "Selected work. Open a card to see the details.",
+    "filter": "Filter by technology",
+    "all": "All",
+    "shown": "{count, plural, one {Showing # project} other {Showing # projects}}",
+    "empty": "No projects with this technology yet.",
+    "details": "Details",
+    "github": "GitHub",
+    "demo": "Demo"
+  },
+  "Project": {
+    "back": "All projects",
+    "overview": "Overview",
+    "features": "What's inside",
+    "stack": "Stack",
+    "year": "Year",
+    "role": "Role",
+    "links": "Links",
+    "github": "Source code",
+    "demo": "Live demo",
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "Experience": {
+    "title": "Experience & education",
+    "subtitle": "Where I've studied and worked.",
+    "present": "present",
+    "types": {
+      "work": "Work",
+      "education": "Education",
+      "course": "Course"
+    }
+  },
+  "Contact": {
+    "title": "Let's work together",
+    "subtitle": "Open to full-time roles and freelance projects. Message me on Telegram or leave a note — I reply within a day.",
+    "email": "Email",
+    "telegram": "Telegram",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "form": {
+      "title": "Send a message",
+      "name": "Name",
+      "namePlaceholder": "How should I call you",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell me about your project",
+      "send": "Send",
+      "subject": "Portfolio message from {name}",
+      "success": "Thank you, {name}! Your email app will open with the message ready to send.",
+      "again": "Write another"
+    }
+  },
+  "Footer": {
+    "rights": "© {year} {name}",
+    "built": "Built with Next.js and Tailwind CSS",
+    "top": "Back to top"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "text": "Looks like this page doesn't exist or has moved.",
+    "home": "Go home"
+  }
+}

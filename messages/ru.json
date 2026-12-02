@@ -1,0 +1,121 @@
+{
+  "Meta": {
+    "title": "{name} — Frontend-разработчик",
+    "description": "Портфолио frontend-разработчика: проекты на React, Next.js и Node.js, навыки, опыт и контакты.",
+    "projectTitle": "{project} — {name}"
+  },
+  "A11y": {
+    "skip": "Перейти к содержимому",
+    "home": "На главную",
+    "photo": "Фото: {name}",
+    "external": "(откроется в новой вкладке)"
+  },
+  "Nav": {
+    "about": "Обо мне",
+    "skills": "Навыки",
+    "projects": "Проекты",
+    "experience": "Опыт",
+    "contact": "Контакты",
+    "open": "Открыть меню",
+    "close": "Закрыть меню",
+    "main": "Основная навигация"
+  },
+  "Theme": {
+    "toggle": "Переключить тему"
+  },
+  "LocaleSwitcher": {
+    "label": "Язык",
+    "ru": "Русский",
+    "en": "English"
+  },
+  "Hero": {
+    "status": "Открыт к предложениям",
+    "greeting": "Привет, я",
+    "tagline": "Делаю интерфейсы, которые быстро грузятся, понятно работают и приятно выглядят на любом экране.",
+    "projects": "Мои проекты",
+    "contact": "Связаться",
+    "scroll": "Листайте вниз"
+  },
+  "About": {
+    "title": "Обо мне",
+    "city": "Город",
+    "focus": "Фокус",
+    "stack": "Основной стек",
+    "projects": "Проекты",
+    "projectsCount": "{count, plural, one {# проект} few {# проекта} many {# проектов} other {# проекта}}"
+  },
+  "Skills": {
+    "title": "Навыки",
+    "subtitle": "Технологии, с которыми я работаю каждый день.",
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Инструменты"
+    }
+  },
+  "Projects": {
+    "title": "Проекты",
+    "subtitle": "Избранные работы. Нажмите на карточку, чтобы узнать подробности.",
+    "filter": "Фильтр по технологии",
+    "all": "Все",
+    "shown": "{count, plural, one {Показан # проект} few {Показано # проекта} many {Показано # проектов} other {Показано # проекта}}",
+    "empty": "С этой технологией проектов пока нет.",
+    "details": "Подробнее",
+    "github": "GitHub",
+    "demo": "Демо"
+  },
+  "Project": {
+    "back": "Все проекты",
+    "overview": "О проекте",
+    "features": "Что сделано",
+    "stack": "Стек",
+    "year": "Год",
+    "role": "Роль",
+    "links": "Ссылки",
+    "github": "Исходный код",
+    "demo": "Открыть демо",
+    "prev": "Предыдущий",
+    "next": "Следующий"
+  },
+  "Experience": {
+    "title": "Опыт и обучение",
+    "subtitle": "Где я учился и работал.",
+    "present": "по настоящее время",
+    "types": {
+      "work": "Работа",
+      "education": "Обучение",
+      "course": "Курс"
+    }
+  },
+  "Contact": {
+    "title": "Давайте поработаем вместе",
+    "subtitle": "Открыт к работе в команде и фриланс-проектам. Напишите в Telegram или оставьте сообщение — отвечу в течение дня.",
+    "email": "Email",
+    "telegram": "Telegram",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "form": {
+      "title": "Написать сообщение",
+      "name": "Имя",
+      "namePlaceholder": "Как к вам обращаться",
+      "email": "Email",
+      "emailPlaceholder": "you@example.com",
+      "message": "Сообщение",
+      "messagePlaceholder": "Расскажите о задаче",
+      "send": "Отправить",
+      "subject": "Сообщение с сайта-портфолио от {name}",
+      "success": "Спасибо, {name}! Сейчас откроется почтовый клиент с готовым письмом.",
+      "again": "Написать ещё"
+    }
+  },
+  "Footer": {
+    "rights": "© {year} {name}",
+    "built": "Сделано на Next.js и Tailwind CSS",
+    "top": "Наверх"
+  },
+  "NotFound": {
+    "title": "Страница не найдена",
+    "text": "Похоже, такой страницы нет или она переехала.",
+    "home": "На главную"
+  }
+}

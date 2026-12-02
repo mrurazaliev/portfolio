@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+/* Тёмная тема включается классом .dark на <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f3f1ec;
+  --surface: #fbfaf7;
+  --fg: #141414;
+  --muted: #64615b;
+  --line: #dcd8cf;
+  --accent: #ff4f1a;
+  --accent-fg: #ffffff;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0d0d0e;
+  --surface: #151517;
+  --fg: #edebe6;
+  --muted: #9b9891;
+  --line: #29292c;
+  --accent: #ff6a35;
+  --accent-fg: #0d0d0e;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans:
+    var(--font-sans-latin), var(--font-sans-cyrillic), ui-sans-serif, system-ui,
+    "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono:
+    var(--font-mono-latin), var(--font-mono-cyrillic), ui-monospace, "Cascadia Code",
+    Consolas, monospace;
+
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+::selection {
+  background: var(--accent);
+  color: var(--accent-fg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Лёгкая «бумажная» сетка на фоне hero */
+.grid-bg {
+  background-image:
+    linear-gradient(to right, var(--line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--line) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse at 30% 40%, #000 20%, transparent 70%);
+}
+
+/* ---------- Появление при скролле ----------
+   Класс .js ставит inline-скрипт в <head>: без JS контент виден сразу. */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--reveal-delay, 0ms);
+}
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes pulse-dot {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, #22c55e 60%, transparent); }
+  100% { box-shadow: 0 0 0 10px transparent; }
+}
+
+.pulse-dot {
+  animation: pulse-dot 1.6s ease-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .pulse-dot {
+    animation: none;
+  }
+}
